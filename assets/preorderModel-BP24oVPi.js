@@ -1,0 +1,1 @@
+var d=(e=>(e[e.Unordered=0]="Unordered",e[e.Ordered=1]="Ordered",e))(d||{}),U=(e=>(e[e.Unsigned=0]="Unsigned",e[e.Signing=1]="Signing",e[e.Signed=2]="Signed",e[e.Frozen=3]="Frozen",e))(U||{});export{U as C,d as P};
